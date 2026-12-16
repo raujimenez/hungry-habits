@@ -9,7 +9,7 @@ services:
       - POSTGRES_USER=${DB_USER}
       - POSTGRES_PASSWORD=${DB_PASSWORD}
     ports: 
-      - 5432:5432
+      - "127.0.0.1:5432:5432"
     volumes:
       - postgres-db-data:/var/lib/postgresql/data:rw
       - ./sql:/docker-entrypoint-initdb.d/
